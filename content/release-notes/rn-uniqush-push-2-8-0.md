@@ -24,7 +24,7 @@ Anyone running uniqush for APNs should treat this as a required upgrade:
 2.7.0 could not deliver an iOS notification at all. The changes are verified
 against a conformance simulator and Apple's sandbox, but not yet against a
 real device; see
-[docs/apns-verification-plan.md](https://github.com/uniqush/uniqush-push/blob/master/docs/apns-verification-plan.md).
+[docs/apns-verification-plan.md](https://github.com/uniqush/uniqush-push/blob/2.8.0/docs/apns-verification-plan.md).
 
 - Bugfix: Use the HTTP/2 API by default. Apple shut the binary protocol down on 31 March 2021.
   `uniqush.http2=0` still selects it and logs a deprecation warning; it will be removed in a future release.
@@ -80,7 +80,7 @@ Database:
   APNs from a certificate to a `.p8` -- without losing subscriptions. A delivery point's provider is now
   derived from its service and push service type rather than read from the stored binding; the binding is
   still written, so a rollback needs no repair.
-  ([docs/delivery-point-rebinding.md](https://github.com/uniqush/uniqush-push/blob/master/docs/delivery-point-rebinding.md))
+  ([docs/delivery-point-rebinding.md](https://github.com/uniqush/uniqush-push/blob/2.8.0/docs/delivery-point-rebinding.md))
 - New feature: `/checkdb` reports database inconsistencies. Read-only and lock-free, so it is safe to run
   against production. Run it before upgrading a database created before 2.6.0.
 

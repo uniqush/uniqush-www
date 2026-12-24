@@ -15,9 +15,10 @@ helps explain the basic idea.
 The latest news about Uniqush is posted to our [blog](/blog/).
 
 The latest release is
-[2.12.0](/release-notes/rn-uniqush-push-2-12-0.html), which reports the push
-service's own reason for each removed device, retries transient connection
-failures, and fixes FCM devices reported gone not being removed. 2.11.1 was a
+[2.12.1](/release-notes/rn-uniqush-push-2-12-1.html), a bugfix release that
+keeps Web Push endpoints out of logs and errors and removes ADM devices Amazon
+reports as gone. 2.12.0 reports the push service's own reason for each removed
+device and retries transient connection failures. 2.11.1 was a
 security update for Web Push. 2.11.0 added an optional bearer token for the
 REST API and RFC 8030 headers for Web Push, and is built with a Go that
 distrusts the compromised eMudhra CAs. 2.10.0 added `/metrics`.
